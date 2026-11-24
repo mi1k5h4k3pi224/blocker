@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.19
-! Last modified: 2026-11-06 21:30
+! Version: 3.20
+! Last modified: 2026-11-24 20:50
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -339,6 +339,7 @@ www.macrumors.com##.slick-inline-search-panel
 www.macrumors.com###mc-embedded-subscribe-form
 www.macrumors.com##div.block--2_RlJqhg
 www.macrumors.com##.inline--Nnb-B96C.heading--h3--23mHEuMI.heading--1cooZo6n
+forums.macrumors.com##.mrMemberPitch
 
 ! https://www.theverge.com
 www.theverge.com###zephr-footer-container
@@ -770,3 +771,10 @@ www.iphone-ticker.de###verbraucherhinweis-b-content-desktop > .r26-werbung
 
 ! https://percentagecalculator.net
 percentagecalculator.net##.pc-incontent
+
+! https://www.abomix.de
+www.abomix.de##.d-md-block.d-none.stickyNewsletter
+
+! https://www.funke.fun
+www.funke.fun##body > .mt-4
+www.funke.fun##.anzeigenkennung.spark-container-desktop
