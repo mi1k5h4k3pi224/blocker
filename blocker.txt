@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.20
-! Last modified: 2026-11-24 20:50
+! Version: 3.21
+! Last modified: 2026-11-27 17:00
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -32,6 +32,7 @@ feedly.com##div>p>a:has-text(/during Prime Day/i):upward(article)
 feedly.com##div>p>a:has-text(/Prime Day event/i):upward(article)
 feedly.com##div>p>a:has-text(/Prime Day deals/i):upward(article)
 feedly.com##div>p>a:has-text(/Prime Day sales/i):upward(article)
+feedly.com##div>p>a:has-text(/best Black Friday/i):upward(article)
 feedly.com##div>p>a:has-text(/Black Friday sale/i):upward(article)
 feedly.com##div>p>a:has-text(/Black Friday deals/i):upward(article)
 feedly.com##div>p>a:has-text(/Black Friday Apple deals/i):upward(article)
