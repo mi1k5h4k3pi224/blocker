@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.24
-! Last modified: 2026-12-03 18:45
+! Version: 3.25
+! Last modified: 2026-12-05 12:35
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -787,3 +787,4 @@ t3n.de##.hFfmYs.DayForm__FreebiePanel-sc-7376b694-7
 ! https://portwatch-vi.xyz
 portwatch-vi.xyz##.ig-deal
 portwatch-vi.xyz##.ig-banner
+portwatch-vi.xyz##[aria-label="Sponsored: Instant Gaming"]
