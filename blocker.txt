@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.26
-! Last modified: 2026-12-08 13:30
+! Version: 3.27
+! Last modified: 2026-12-08 13:40
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -111,7 +111,8 @@ feedly.com##div>p>a:has-text(/Polizeibericht vom/i):upward(article)
 ! --------------[Services]-----------------------------------------------------------------------------
 
 ! https://outlook.live.com
-
+outlook.live.com###owaBuyMicrosoft365Btn_container
+outlook.live.com###owaRewardsBtn_container
 
 ! https://open.spotify.com
 open.spotify.com##.GenericModal__overlay--afterOpen.GenericModal__overlay--animated.GenericModal__overlay
