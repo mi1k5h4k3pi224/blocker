@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.25
-! Last modified: 2026-12-05 12:35
+! Version: 3.26
+! Last modified: 2026-12-08 13:30
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -111,23 +111,7 @@ feedly.com##div>p>a:has-text(/Polizeibericht vom/i):upward(article)
 ! --------------[Services]-----------------------------------------------------------------------------
 
 ! https://outlook.live.com
-outlook.live.com###owaMeetNowButton > div
-outlook.live.com##.Ogt7j
-outlook.live.com##.Ogqyq
-outlook.live.com##.Mt2TB.TSNPD
-outlook.live.com##.mt0HY.H6BPk
-outlook.live.com##.LBktY > .GssDD
-outlook.live.com##.jYY8g.CCkr1
-outlook.live.com##.bSrhA.pX_v1
-outlook.live.com##.pBKjV
-outlook.live.com##.VPtFloqixpkkqJNcOv2T
-outlook.live.com##._28ithXDZzMqSN0YAG2rCVn
-outlook.live.com##._4EQjiwXF4KIhqby_Qqf8J
-outlook.live.com##.bSrhA9tkC2MEA7Dy7eWe.pX_v1fcFEGaM6uhNozvY
-outlook.live.com##.AK_mylzu6VA12_DCpmXg > .pBKjVBVDRKIDHWS0A95I
-outlook.live.com##._1dBL6mV6xRANqjh_Z8BjN6 > ._1fti_QgAzqGWPGlqh_FSvI
-outlook.live.com##._1xCBLVKl1qp6BB2jT7GN5b > ._3_hHr3kfEhbNYRFM5YJxH9
-outlook.live.com##._3aRm9-c4VI9gXlSh855LSx._3_hHr3kfEhbNYRFM5YJxH9
+
 
 ! https://open.spotify.com
 open.spotify.com##.GenericModal__overlay--afterOpen.GenericModal__overlay--animated.GenericModal__overlay
