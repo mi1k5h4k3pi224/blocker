@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.29
-! Last modified: 2026-12-12 13:50
+! Version: 3.30
+! Last modified: 2026-12-14 12:15
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -342,6 +342,7 @@ www.404media.co##.kg-callout-card-grey.kg-callout-card.kg-card
 www.404media.co##.no-overflow.post__content > [src]
 
 ! https://www.motor1.com
+||truescuba.com^$domain=motor1.com
 www.motor1.com##.rec-strip
 www.motor1.com##.adfeed-container
 www.motor1.com##.relatedContent-new
