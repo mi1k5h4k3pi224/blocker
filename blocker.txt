@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.32
-! Last modified: 2026-12-18 12:55
+! Version: 3.33
+! Last modified: 2026-12-18 15:05
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -197,8 +197,8 @@ www.youtube.com##ytd-rich-item-renderer.ytd-rich-grid-renderer:has(.badge-style-
 www.youtube.com##.ytp-suggested-action-badge-icon
 www.youtube.com##.ytp-suggested-action-badge-expanded.ytp-suggested-action-badge-with-controls.ytp-suggested-action-badge-content-forward.ytp-suggested-action-badge-with-offline-slate.ytp-suggested-action-badge.ytp-button
 www.youtube.com###content>.yt-related-chip-cloud-renderer.style-scope
-www.youtube.com###actions:is([aria-label="Thanks"], [aria-label="Clip"], [aria-label="Download"]):upward(ytd-button-renderer)
-www.youtube.com##button:is([aria-label="Thanks"], [aria-label="Clip"], [aria-label="Download"]):upward(2)
+www.youtube.com###actions:is([aria-label="Thanks"], [aria-label="Clip"], [aria-label="Shop"], [aria-label="Download"]):upward(ytd-button-renderer)
+www.youtube.com##button:is([aria-label="Thanks"], [aria-label="Clip"], [aria-label="Shop"], [aria-label="Download"]):upward(2)
 www.youtube.com##.ytp-button.ytp-miniplayer-button
 www.youtube.com##.ytp-button.ytp-prev-button
 www.youtube.com###voice-search-button
