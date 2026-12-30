@@ -1,7 +1,7 @@
 ! Title: 🍍 [mi1k5h4k3pi224] Annoyances Blocker (Private)
 ! Description: Random list of annoyances
-! Version: 3.33
-! Last modified: 2026-12-18 15:05
+! Version: 3.34
+! Last modified: 2026-12-30 11:25
 ! Expires: 2 days (update frequency)
 ! Homepage: https://github.com/mi1k5h4k3pi224/blocker
 
@@ -137,6 +137,7 @@ spotify.com##section:has-text(/^Audiobooks/)
 ! https://www.google.com
 ||ogs.google.com/widget/callout$subdocument
 google.com##promo-middle-slot
+google.com#@#div:not([role]) > div[data-hveid] div[style^="margin-bottom:"][data-hveid]:has(div[id^="folsrch"])
 
 ! https://translate.google.com
 translate.google.com###google-hats-survey
@@ -690,6 +691,7 @@ www.flightconnections.com##.join-flc
 
 ! https://www.smarthomeassistent.de
 www.smarthomeassistent.de##.cf.wrap.adslot_header
+www.smarthomeassistent.de##.sha-pg
 
 ! https://storiesig.info
 storiesig.info##.b-widget-left
